@@ -37,7 +37,7 @@ The goal was to mostly use raw python but not to avoid libraries entirely, choos
 
 I completed all 12 days of Advent of Code 2025 and earned all available stars.
 
-The notebooks in this repository contain the solutions I developed, while the actual puzzle inputs I used are intentionally not included.
+The notebooks in this repository contain the solutions I developed, while the actual puzzle inputs I used are intentionally not included for reasons outlined below.
 
 ## Inputs and Advent of Code Content
 
